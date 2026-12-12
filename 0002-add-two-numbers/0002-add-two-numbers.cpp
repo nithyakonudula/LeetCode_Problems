@@ -8,6 +8,7 @@
  *     ListNode(int x, ListNode *next) : val(x), next(next) {}
  * };
  */
+
 class Solution {
 public:
     ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
@@ -32,9 +33,67 @@ public:
             l2 = (l2 != nullptr) ? l2->next : nullptr;
 
         }
+        
 
         ListNode *result = dummy->next;
         delete dummy;
         return result;
     }
 };
+
+
+
+
+
+
+//------------------------------------------BRUTE FORCE--------------------------------------------------------
+/*
+  Definition for singly-linked list.
+  struct ListNode {
+      int val;
+      ListNode *next;
+      ListNode() : val(0), next(nullptr) {}
+      ListNode(int x) : val(x), next(nullptr) {}
+      ListNode(int x, ListNode *next) : val(x), next(next) {}
+ };
+class Solution {
+public:
+    ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
+        long long num1 = 0, num2 = 0;
+        long long place = 1;
+
+        while(l1 != nullptr){
+            num1 += l1->val * place;
+            place = place*10;
+            l1 = l1->next;
+        }
+
+        place = 1;
+
+        while(l2 != nullptr){
+            num2 += l2->val * place;
+            place = place*10;
+            l2 = l2->next;
+        }
+
+        long long sum = num1 + num2;
+
+        ListNode *dummy = new ListNode(0);
+        ListNode *tail = dummy;
+
+        if(sum == 0){
+            tail->next = new ListNode(0);
+        }
+
+        while(sum > 0){
+            int digit = sum % 10;
+            tail->next = new ListNode(digit);
+            tail = tail->next;
+            sum = sum/10;
+        }
+
+        return dummy->next;
+    }
+};
+
+*/
