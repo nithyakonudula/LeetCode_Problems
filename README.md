@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0136-single-number) |
+| [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -32,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0136-single-number) |
+## Greedy
+|  |
+| ------- |
+| [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
+## Sorting
+|  |
+| ------- |
+| [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
 <!---LeetCode Topics End-->
