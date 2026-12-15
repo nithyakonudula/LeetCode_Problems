@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0136-single-number) |
+| [1535-find-the-winner-of-an-array-game](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1535-find-the-winner-of-an-array-game) |
 | [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
 ## Dynamic Programming
 |  |
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0015-3sum) |
+## Simulation
+|  |
+| ------- |
+| [1535-find-the-winner-of-an-array-game](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1535-find-the-winner-of-an-array-game) |
 <!---LeetCode Topics End-->
