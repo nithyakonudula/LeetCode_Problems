@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0009-palindrome-number) |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 ## Hash Table
 |  |
