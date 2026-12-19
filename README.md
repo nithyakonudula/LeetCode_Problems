@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0006-zigzag-conversion) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0136-single-number) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1535-find-the-winner-of-an-array-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
 ## Dynamic Programming
 |  |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0015-3sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
 | ------- |
