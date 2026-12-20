@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0136-single-number) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
 ## Dynamic Programming
 |  |
@@ -60,4 +61,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1535-find-the-winner-of-an-array-game](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1535-find-the-winner-of-an-array-game) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
