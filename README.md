@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0006-zigzag-conversion) |
+| [0125-valid-palindrome](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0125-valid-palindrome) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sliding Window
 |  |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0015-3sum) |
+| [0125-valid-palindrome](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0125-valid-palindrome) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
