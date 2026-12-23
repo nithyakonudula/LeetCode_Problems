@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0009-palindrome-number) |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
+| [2967-minimum-cost-to-make-array-equalindromic](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2967-minimum-cost-to-make-array-equalindromic) |
 ## Hash Table
 |  |
 | ------- |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
+| [2967-minimum-cost-to-make-array-equalindromic](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2967-minimum-cost-to-make-array-equalindromic) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -47,11 +49,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0011-container-with-most-water) |
 | [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
+| [2967-minimum-cost-to-make-array-equalindromic](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2967-minimum-cost-to-make-array-equalindromic) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/0015-3sum) |
 | [2706-buy-two-chocolates](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2706-buy-two-chocolates) |
+| [2967-minimum-cost-to-make-array-equalindromic](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2967-minimum-cost-to-make-array-equalindromic) |
 ## Two Pointers
 |  |
 | ------- |
@@ -71,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2104-sum-of-subarray-ranges) |
+## Binary Search
+|  |
+| ------- |
+| [2967-minimum-cost-to-make-array-equalindromic](https://github.com/nithyakonudula/LeetCode_Problems/tree/master/2967-minimum-cost-to-make-array-equalindromic) |
 <!---LeetCode Topics End-->
